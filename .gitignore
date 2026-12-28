@@ -1,0 +1,34 @@
+# Данные пользователей и секреты — НИКОГДА не коммитить
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+logs/
+*.log
+.env
+.env.*
+*.env
+
+# Ключи, сертификаты, бэкапы
+*.key
+*.pem
+*.p12
+*.keystore
+*.jks
+backups/
+*.bak
+
+# Сборка
+__pycache__/
+*.pyc
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+
+# ОС
+.DS_Store
+Thumbs.db
